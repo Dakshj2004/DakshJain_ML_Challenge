@@ -19,3 +19,5 @@ Prediction Visualization: The script successfully visualized predictions on samp
 Insights or Next Steps
 The model demonstrates strong learning capabilities, achieving 87.06% validation accuracy with an advanced ResNet50-based architecture. Further optimization could be explored through hyperparameter tuning (e.g., learning rate schedules, optimizer variants) or more aggressive data augmentation.
 To thoroughly evaluate the model's generalization, a detailed confusion matrix analysis on the test set could identify specific classes where performance might be lacking, guiding further model or data refinement.
+
+https://colab.research.google.com/drive/1YYihiUaAGu7HlScf_0Xa7zPjNF78WLGH?usp=sharing
